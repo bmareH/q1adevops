@@ -1,0 +1,1 @@
+This is Practical Q1 A on Git - Resolving merging conflicts!
