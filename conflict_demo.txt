@@ -1,1 +1,1 @@
-Change from Branch B
+Combined changes from A and B"
